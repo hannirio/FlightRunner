@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift / Xcode build artifacts
+app/.build/
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Compiled app bundle (built locally via app/build_app.sh)
+dist/
+
+# Node dependencies (restored via npm install)
+node_modules/
+npm-debug.log*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Raw icon source (bundled icon is app/AppIcon.icns; README uses docs/icon.png)
+icon.jpeg
+
+# Local runtime / env secrets
+.env
+.env.*
+*.log
+*.db
+*.db-wal
+*.db-shm

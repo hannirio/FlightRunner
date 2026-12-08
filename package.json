@@ -1,0 +1,22 @@
+{
+  "name": "flightrunner",
+  "version": "1.0.0",
+  "description": "FlightRunner — macOS desktop flight price monitor & deal radar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hannirio/FlightRunner.git"
+  },
+  "keywords": [
+    "macos",
+    "swiftui",
+    "flight",
+    "price-tracker",
+    "menubar"
+  ],
+  "author": "hannirio",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@fly-ai/flyai-cli": "^1.0.16"
+  }
+}
